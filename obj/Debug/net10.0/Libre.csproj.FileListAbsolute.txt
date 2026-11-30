@@ -1,0 +1,14 @@
+C:\Users\arihe\Libre\bin\Debug\net10.0\Libre.exe
+C:\Users\arihe\Libre\bin\Debug\net10.0\Libre.deps.json
+C:\Users\arihe\Libre\bin\Debug\net10.0\Libre.runtimeconfig.json
+C:\Users\arihe\Libre\bin\Debug\net10.0\Libre.dll
+C:\Users\arihe\Libre\bin\Debug\net10.0\Libre.pdb
+C:\Users\arihe\Libre\obj\Debug\net10.0\Libre.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arihe\Libre\obj\Debug\net10.0\Libre.AssemblyInfoInputs.cache
+C:\Users\arihe\Libre\obj\Debug\net10.0\Libre.AssemblyInfo.cs
+C:\Users\arihe\Libre\obj\Debug\net10.0\Libre.csproj.CoreCompileInputs.cache
+C:\Users\arihe\Libre\obj\Debug\net10.0\Libre.dll
+C:\Users\arihe\Libre\obj\Debug\net10.0\refint\Libre.dll
+C:\Users\arihe\Libre\obj\Debug\net10.0\Libre.pdb
+C:\Users\arihe\Libre\obj\Debug\net10.0\Libre.genruntimeconfig.cache
+C:\Users\arihe\Libre\obj\Debug\net10.0\ref\Libre.dll
