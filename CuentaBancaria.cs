@@ -75,7 +75,7 @@ public class CuentaBancaria
     public void MostrarEstado()
     {
         string estadoTexto = EstaActiva ? "ACTIVA" : "BLOQUEADA";
-        Console.WriteLine($"\n📋 Cuenta: {DNI} | Titular: {titular} | Saldo: {saldo}€ | Estado: {estadoTexto}");
+        Console.WriteLine($"\n Cuenta: {DNI} | Titular: {titular} | Saldo: {saldo}€ | Estado: {estadoTexto}");
     }
 
    }
