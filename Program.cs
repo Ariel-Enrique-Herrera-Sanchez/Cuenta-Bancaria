@@ -4,8 +4,8 @@
 
 using Libre;
 
-CuentaBancaria cuenta1 = new CuentaBancaria("ES1234", "Ariel ", 500);
-CuentaBancaria cuenta2 = new CuentaBancaria("ES1234", "Jose", 1000);
+CuentaBancaria cuenta1 = new CuentaBancaria("L456565", "Ariel ", 500);
+CuentaBancaria cuenta2 = new CuentaBancaria("456565", "Jose", 1000);
 
 // Mostrar estado inicial
 cuenta1.MostrarEstado();    
